@@ -9,3 +9,5 @@ Após um bom estudo sobre python e estatística que estava bem cru, consegui com
 Tenho um SBC (orange pi3B) para projetos e resolvi colocar nele o code-server e o jupyter notebook para a realização dessas atividades. Apesar de lentos, posso deixá-lo rodando direto. ;)
 
 Tive dificuldades em compreender as teorias então tive que assistir às aulas diversas vezes, além de outras pesquisas sobre o tema, conjugado com explicações com IA.
+Como a propposta era testar outras possibilidades, então fui procurar outras combinações de parâmetros que pudesse alcançar o melhor resultado.
+Segue neste repositório o código testado.
