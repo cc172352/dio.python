@@ -13,3 +13,4 @@ Como a propposta era testar outras possibilidades, então fui procurar outras co
 Segue neste repositório o código testado.
 
 Ao executar esse script estava preocupado com a performance pelo fato do arquivo de dataset ter mais de 60MB promovi uma redução transformando todos os campos que tinham possibilidades de se reduzir ao mínimo o uso da memória.
+Outro motivo para a redução foi a utilização de um SBC Orange Pi 3B como servidor para o jupyter Notebook e code-cerver
