@@ -11,3 +11,5 @@ Tenho um SBC (orange pi3B) para projetos e resolvi colocar nele o code-server e 
 Tive dificuldades em compreender as teorias então tive que assistir às aulas diversas vezes, além de outras pesquisas sobre o tema, conjugado com explicações com IA.
 Como a propposta era testar outras possibilidades, então fui procurar outras combinações de parâmetros que pudesse alcançar o melhor resultado.
 Segue neste repositório o código testado.
+
+Ao executar esse script estava preocupado com a performance pelo fato do arquivo de dataset ter mais de 60MB promovi uma redução transformando todos os campos que tinham possibilidades de se reduzir ao mínimo o uso da memória.
